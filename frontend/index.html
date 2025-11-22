@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financial Document AI Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Main Content -->
+    <div class="main-content">
+        <div class="hero">
+            <h1>📊 Financial Document AI Assistant</h1>
+            <p>AI-powered insights from your financial documents</p>
+        </div>
+    </div>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget" id="chat-widget">
+        <!-- Chat Toggle Button -->
+        <button class="chat-toggle" id="chat-toggle" aria-label="Open chat">
+            <span class="chat-icon">💬</span>
+            <span class="close-icon">✕</span>
+        </button>
+
+        <!-- Chat Container -->
+        <div class="chat-container" id="chat-container">
+            <div class="chat-header">
+                <div class="header-info">
+                    <div class="bot-avatar">🤖</div>
+                    <div class="header-text">
+                        <h3>Financial Assistant</h3>
+                        <span class="status">● Online</span>
+                    </div>
+                </div>
+                <button class="minimize-btn" id="minimize-btn" aria-label="Minimize chat">−</button>
+            </div>
+
+            <div class="chat-messages" id="chat-messages">
+                <!-- Welcome Message -->
+                <div class="message bot-message">
+                    <div class="message-content">
+                        <h4>👋 Welcome to Financial Document AI Assistant!</h4>
+                        <p>I'm powered by Claude AI and can answer questions about your financial documents.</p>
+                        <div class="inline-faqs">
+                            <p><strong>Try asking:</strong></p>
+                            <button class="inline-faq-btn" data-query="What are the key financial highlights?">
+                                📈 Key Financial Highlights
+                            </button>
+                            <button class="inline-faq-btn" data-query="What is the gross NPA ratio?">
+                                📊 Gross NPA Ratio
+                            </button>
+                            <button class="inline-faq-btn" data-query="What was the revenue growth?">
+                                💰 Revenue Growth
+                            </button>
+                            <button class="inline-faq-btn" data-query="What is the ROE percentage?">
+                                📉 Return on Equity
+                            </button>
+                        </div>
+                        <p>Ask me anything about your financial documents!</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-container">
+                <div class="input-wrapper">
+                    <input type="text" id="chat-input" placeholder="Ask about financial documents..." maxlength="500">
+                    <button class="send-btn" id="send-btn" aria-label="Send message">
+                        <svg viewBox="0 0 24 24" width="20" height="20">
+                            <path fill="currentColor" d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="input-hint">Press Enter to send • Powered by Claude AI</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
